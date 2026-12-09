@@ -49,10 +49,18 @@ Other tools I've developed with, at work or in personal projects:
 
 <br>
 
+## More about me
+
 <table>
   <tr>
-    <th align="center" width="50%"><a href="https://petri.zip">Check out my portfolio →</a></th>
-    <th align="center" width="50%"><a href="https://blog.petri.zip">Take a look at my blog →</a></th>
+    <td align="center" width="50%">
+      <strong><a href="https://petri.zip">Check out my portfolio →</a></strong><br>
+      A more visual way to get to know me and my work.
+    </td>
+    <td align="center" width="50%">
+      <strong><a href="https://blog.petri.zip">Take a look at my blog →</a></strong><br>
+      Where I post studies and experiments to share with others.
+    </td>
   </tr>
   <tr>
     <td align="center"><a href="https://petri.zip"><img src="./assets/portfolio.png" alt="Portfolio" width="100%" /></a></td>
