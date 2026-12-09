@@ -49,6 +49,19 @@ Other tools I've developed with, at work or in personal projects:
 
 <br>
 
+<table>
+  <tr>
+    <th align="center" width="50%"><a href="https://petri.zip">Check out my portfolio →</a></th>
+    <th align="center" width="50%"><a href="https://blog.petri.zip">Take a look at my blog →</a></th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://petri.zip"><img src="./assets/portfolio.png" alt="Portfolio" width="100%" /></a></td>
+    <td align="center"><a href="https://blog.petri.zip"><img src="./assets/blog.png" alt="Blog" width="100%" /></a></td>
+  </tr>
+</table>
+
+<br>
+
 ## Working on
 
 > **🧰 [lab](https://github.com/Petri-Hub/lab)**
