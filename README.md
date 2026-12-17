@@ -99,13 +99,13 @@ Other tools I've developed with, at work or in personal projects:
 ```rust
 Total Time: 32 hrs 46 mins
 
-Markdown     9 hrs 12 mins         ███████░░░░░░░░░░░░░░░░░░   28.07 %
-Astro        5 hrs 7 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.65 %
+Markdown     9 hrs 12 mins         ███████░░░░░░░░░░░░░░░░░░   28.09 %
+Astro        5 hrs 7 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.64 %
 Html         3 hrs 15 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.92 %
 Python       3 hrs 4 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.34 %
-Typescript   2 hrs 56 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.98 %
+Typescript   2 hrs 56 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.97 %
 Javascript   2 hrs 15 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.86 %
-Unknown      2 hrs 2 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.20 %
+Unknown      2 hrs 2 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.19 %
 ```
 
 <!--END_SECTION:waka-->
