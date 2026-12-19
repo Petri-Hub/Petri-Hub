@@ -97,15 +97,15 @@ Other tools I've developed with, at work or in personal projects:
 <!--START_SECTION:waka-->
 
 ```rust
-Total Time: 32 hrs 51 mins
+Total Time: 32 hrs 17 mins
 
-Markdown     9 hrs 16 mins         ███████░░░░░░░░░░░░░░░░░░   28.20 %
-Astro        5 hrs 7 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.61 %
-Html         3 hrs 15 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.90 %
-Python       3 hrs 4 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.32 %
-Typescript   2 hrs 56 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.96 %
-Javascript   2 hrs 15 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.85 %
-Unknown      2 hrs 2 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.18 %
+Markdown     9 hrs 58 mins         ███████▓░░░░░░░░░░░░░░░░░   30.92 %
+Astro        4 hrs 6 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   12.70 %
+Html         3 hrs 15 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.07 %
+Python       3 hrs 14 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.00 %
+Typescript   2 hrs 50 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.79 %
+Javascript   2 hrs 3 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
+Unknown      1 hrs 57 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.06 %
 ```
 
 <!--END_SECTION:waka-->
