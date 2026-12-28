@@ -12,7 +12,9 @@
 
 ## About
 
-With 4+ years in the industry, the last two on payment systems, I'm a software developer working mostly with Java, Quarkus, Kubernetes and AWS. I'm currently studying software fundamentals and system design, while pursuing my bachelor's degree in Computer Science at FAM. Outside of work I'm a game enthusiast, and my free time goes into my homelab, ARG puzzles, indie games, manga and volleyball. My personal dream is to build a game of my own.
+I'm a software engineer with 4+ years in the role, the last two in fintech. Most of my work is backend, with Java and Quarkus running on Kubernetes and AWS, and I also build the web and mobile side with TypeScript and React. I use AI heavily, and I take code end to end, from the idea to production.
+
+I'm studying Computer Science at FAM. Outside work I tinker with my homelab, write on my blog, and like volleyball, manga, indie games and ARG puzzles, which are mysteries people solve together online. One day I want to release a game of my own.
 
 <br>
 
@@ -41,11 +43,11 @@ With 4+ years in the industry, the last two on payment systems, I'm a software d
 
 Other tools I've developed with, at work or in personal projects:
 
-- **Backend:** Node.js, Express.js
-- **Front-end & mobile:** JavaScript, React, Next.js, React Native
+- **Backend:** Node.js, Express.js, Python
+- **Front-end & mobile:** JavaScript, React, Next.js, React Native, Astro
 - **Databases:** SQL (PostgreSQL) and NoSQL (MongoDB, Redis)
-- **Infra:** Kubernetes, Argo CD, AWS, Grafana
-- **Home lab:** Cloudflare, Nginx, GitHub Actions
+- **Infra:** Kubernetes, Argo CD, AWS, Grafana, Prometheus
+- **Homelab:** Cloudflare, Tailscale, NGINX, GitHub Actions
 
 <br>
 
@@ -55,11 +57,11 @@ Other tools I've developed with, at work or in personal projects:
   <tr>
     <td align="center" width="50%">
       <strong><a href="https://petri.zip">Check out my portfolio →</a></strong><br>
-      A more visual way to get to know me and my work.
+      My work, my projects and my homelab, live.
     </td>
     <td align="center" width="50%">
       <strong><a href="https://blog.petri.zip">Take a look at my blog →</a></strong><br>
-      Where I post studies and experiments to share with others.
+      What I'm studying, written while I learn it.
     </td>
   </tr>
   <tr>
@@ -74,21 +76,35 @@ Other tools I've developed with, at work or in personal projects:
 
 > **🧰 [lab](https://github.com/Petri-Hub/lab)**
 >
-> A homelab running on a laptop, declared entirely in Terraform and Docker Compose. It hosts game servers, an agent and internal services, reachable through Tailscale and a one-time-code tunnel, with deduplicated backups to a pendrive and the cloud.
+> I took an old laptop and turned it into my home server. It runs my game servers, backups, everyday tools and AI agents, and I manage everything on it as code.
 >
-> `Terraform` `Docker Compose` `Tailscale` `Dozzle` `UpSnap` `Restic` `rclone` `Ofelia` `Ubuntu Server`
+> `Terraform` `Docker Compose` `Cloudflare` `Tailscale` `NGINX` `Restic` `GitHub Actions`
 
 > **🐦 [pepper](https://github.com/Petri-Hub/pepper)**
 >
-> My personal assistant, a Hermes agent in my homelab. She talks on Telegram, Discord and voice, handles reminders, Gmail, Calendar and Drive, and opens pull requests as her own GitHub App. She delegates larger coding jobs to Claude Code in a Modal sandbox.
+> My AI assistant. I talk to her by chat, and she takes care of my reminders, mail and calendar, day and night. She runs on my homelab and opens pull requests from her own GitHub account.
 >
-> `Hermes` `GPT` `MCP` `Modal` `Claude Code` `Docker` `Telegram Bot API` `Discord`
+> `Hermes` `MCP` `Python` `Docker` `Telegram` `Discord`
+
+> **🧪 [roblox-with-swe](https://github.com/Petri-Hub/roblox-with-swe)**
+>
+> A Roblox game I'm making with my friends, taken care of like a software project, with version control, tests and releases. They ask for a change on Discord, and Lemon, my second agent, writes it and opens a pull request.
+>
+> `Luau` `Python` `Hermes` `Discord` `GitHub Actions`
+
+> **🎓 [fam-mcp](https://github.com/Petri-Hub/fam-mcp)**
+>
+> My university portal has no API, so I built a server that lets AI assistants read my grades, absences and exams. It has 21 tools, all of them read-only, and it is published on PyPI.
+>
+> `Python` `FastMCP` `MCP` `PyPI`
 
 > **🖋️ [plog](https://github.com/Petri-Hub/plog)**
 >
-> My technical blog, published in Portuguese and English. A static Astro site with React components, strict TypeScript and Markdown posts, kept small enough to read in full. Every change arrives as a reviewed pull request, and coding agents work from rules written in the repository.
+> My blog. I write about what I'm studying while I learn it, in Portuguese and English. Astro turns the posts into static pages, and only the search uses Preact.
 >
-> `Astro` `React` `TypeScript` `Markdown` `Vercel` `Prettier` `Husky`
+> `Astro` `TypeScript` `Preact` `MDX` `Vercel`
+
+The rest is on [my portfolio](https://petri.zip/en-us/projects/), with the story of each one.
 
 <br>
 
