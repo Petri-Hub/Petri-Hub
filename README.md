@@ -130,4 +130,4 @@ Typescript   1 hrs 44 mins         █░░░░░░░░░░░░░░
 
 ## Contact
 
-The easiest way to reach me is by e-mail: [fernando.petri01@gmail.com](mailto:fernando.petri01@gmail.com).
+The easiest way to reach me is by [LinkedIn](https://www.linkedin.com/in/fernando-petri/), or by e-mail: [fernando.petri01@gmail.com](mailto:fernando.petri01@gmail.com).
