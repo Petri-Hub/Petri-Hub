@@ -113,15 +113,15 @@ The rest is on [my portfolio](https://petri.zip/en-us/projects/), with the story
 <!--START_SECTION:waka-->
 
 ```rust
-Total Time: 40 hrs 44 mins
+Total Time: 57 hrs 50 mins
 
-Markdown     16 hrs 40 mins        ██████████▒░░░░░░░░░░░░░░   40.91 %
-Python       5 hrs 49 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.27 %
-Astro        3 hrs 49 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.38 %
-Html         3 hrs 45 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.22 %
-Unknown      2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.35 %
-TSX          2 hrs 4 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.06 %
-Typescript   1 hrs 44 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 %
+Markdown     22 hrs 20 mins        █████████▓░░░░░░░░░░░░░░░   38.64 %
+Python       6 hrs 47 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.73 %
+Text         6 hrs 34 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 %
+Html         4 hrs 43 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 %
+Astro        3 hrs 55 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.77 %
+Luau         3 hrs 6 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.37 %
+Unknown      2 hrs 18 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 %
 ```
 
 <!--END_SECTION:waka-->
